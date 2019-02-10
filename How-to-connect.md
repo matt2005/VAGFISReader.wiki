@@ -2,7 +2,9 @@
 
 Radio pins ENA/CLK/DATA are connected to MCU, also ground must be common.
 
+Here is picture of pinout of radio with pin descriptions and highlighted pins which need to be used + ground of corse!
 
+![Radio pinout](https://raw.githubusercontent.com/wiki/tomaskovacik/VAGFISReader/radio_pinouts.png)
 
 This option on some radios need to be enabled, search internet about this.
 
