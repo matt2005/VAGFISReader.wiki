@@ -14,13 +14,13 @@ So if your radio has these pins you are good to go.
 
 ## There are 2 scenarios:
  * for 5V MCU 
- * MCU with not 5V logic
+ * no 5V logic MCU
 
 ## 5V MCU
 
 This scenario is pretty straight forward scenario as logic lines of this protocol are 5V and mcu is 5V, so no need to any voltage adjustment, only some protection resistors can be put on input of mcu to protect it in case 12V is connected on these pins.
 
-## MCU with not 5V logic
+## no 5V logic MCU
 
 In this scenario logic level are different and they need to be adjusted, lowered to be exact, so [voltage divider](https://en.wikipedia.org/wiki/Voltage_divider) need to be used or [level shifter](https://en.wikipedia.org/wiki/Level_shifter) [one like this will do](https://www.aliexpress.com/item/link/32848959234.html).
 
