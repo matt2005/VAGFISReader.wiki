@@ -28,7 +28,7 @@ In this scenario logic level are different and they need to be adjusted, lowered
 
 This is straight forward if we are talking about voltage dividers, on input we put 5V line of radio, one voltage divider for each line, and output to 3V3 MCU and ground to ground. But it is not all, as we are using 3V3 MCU, internal [pull-up](https://en.wikipedia.org/wiki/Pull-up_resistor) will not work reliably so we need to introduce external one, as these need to be on 5V side (on radio side). Here is a asci representation of these:
 
-[![schematics on easyeda](https://image.easyeda.com/histories/a78108cc70df40079b44ec928b44cdac.png)](https://easyeda.com/tomas.kovacik/vagfisreader_voltage_dividers)
+[![schematics on easyeda](https://image.easyeda.com/histories/068b5cfda64b4b309739cb42d1d2d75e.png)](https://easyeda.com/tomas.kovacik/vagfisreader_voltage_dividers)
 
 
 In case of active level shifters, this is same, input goues to radio and output to 3V3 MCU, ground to ground and do not forget active level shifters require aditional power to be applied, high and low voltage, 
