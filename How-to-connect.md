@@ -13,8 +13,8 @@ This option on some radios need to be enabled, search internet about this, here 
 So if your radio has these pins you are good to go.
 
 ## There are 2 scenarios:
- for 5V MCU 
- MCU with not 5V logic
+ * for 5V MCU 
+ * MCU with not 5V logic
 
 ## 5V MCU
 
