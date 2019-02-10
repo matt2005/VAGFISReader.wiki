@@ -10,7 +10,7 @@
 
 Radio make 100us pulse on ENABLE line (i did not know why, maybe it's just bug or something in blaupunkt radios, I use audi concert radio). Then goes ENABLE high and transfer on data/clk lines begin.
 
-Navigation mode:
+## Navigation mode:
 
 Navigation send first byte of packet (packet ID) like so: ENABLE line goes high, data are send on data/clk lines, after this ENABLE is low and cluster will "request" another byte of data by setting ENABLE line HIGH, navigation then send data over data/clk line 8bits(byte) with one rising endge on ENABLE line. 2nd byte is number of bytes in packet, so cluster know how much data need to be requested. 
 
